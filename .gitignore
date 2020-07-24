@@ -89,7 +89,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -117,6 +116,7 @@ dmypy.json
 
 # IDE
 .idea/
-.vscode/
 # Helm values
 prod-values.yaml
+config.bat
+node_modules
