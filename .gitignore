@@ -90,7 +90,6 @@ celerybeat-schedule
 
 # Environments
 .direnv/
-.env
 .envrc
 .venv
 env/
@@ -119,8 +118,9 @@ dmypy.json
 
 # IDE
 .idea/
-.vscode/
 # Helm values
 prod-values.yaml
 beta-values.yaml
 dev-values.yaml
+config.bat
+node_modules
